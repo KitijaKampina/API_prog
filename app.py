@@ -79,7 +79,7 @@ def filter_sensor_data():
 
     mydb = mysql.connector.connect(
         host="datubaze",
-        user="root"
+        user="root",
         password="root",
         database="mydb",
         port="3306"
