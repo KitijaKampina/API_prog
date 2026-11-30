@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # MySQL connection settings
 db_config = {
-    "host": "datubaze",
+    "host": "10.152.33.119",
     "port": 3306,
     "user": "root",
     "password": "root",
@@ -78,7 +78,7 @@ def filter_sensor_data():
     # return datums1 + datums2
 
     mydb = mysql.connector.connect(
-        host="datubaze",
+        host="10.152.33.119",
         user="root",
         password="root",
         database="mydb",
