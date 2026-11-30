@@ -78,7 +78,7 @@ def filter_sensor_data():
     # return datums1 + datums2
 
     mydb = mysql.connector.connect(
-        host="10.152.33.119",
+        host="datubaze",
         user="root"
         password="root",
         database="mydb",
